@@ -1,0 +1,763 @@
+{
+  "image_size": "600x1080 transparent PNG, character stands on a soft ground shadow",
+  "styles": {
+    "blocky": "Boxy 3D-look characters (square head, rectangular limbs)",
+    "cute": "Soft round characters (big head, small body, big eyes)"
+  },
+  "expressions": [
+    "happy",
+    "sad",
+    "surprised",
+    "angry"
+  ],
+  "characters": [
+    {
+      "id": "rex",
+      "name": "Rex",
+      "role": "boy",
+      "world": "everyday",
+      "age_group": "kid",
+      "about": "Brave, loud, loves games and snacks. Always the first to try something risky.",
+      "traits": [
+        "brave",
+        "impulsive",
+        "funny"
+      ],
+      "look": {
+        "skin": "#f6d3b8",
+        "hair": "#d8321f",
+        "outfit_main": "#1f3f8f",
+        "outfit_accent": "#c0242e",
+        "accessories": [
+          "emblem"
+        ]
+      },
+      "relative_height": 0.9,
+      "images": {
+        "blocky": {
+          "happy": "characters/blocky/rex_blocky_happy.png",
+          "sad": "characters/blocky/rex_blocky_sad.png",
+          "surprised": "characters/blocky/rex_blocky_surprised.png",
+          "angry": "characters/blocky/rex_blocky_angry.png"
+        },
+        "cute": {
+          "happy": "characters/cute/rex_cute_happy.png",
+          "sad": "characters/cute/rex_cute_sad.png",
+          "surprised": "characters/cute/rex_cute_surprised.png",
+          "angry": "characters/cute/rex_cute_angry.png"
+        }
+      }
+    },
+    {
+      "id": "mia",
+      "name": "Mia",
+      "role": "girl",
+      "world": "everyday",
+      "age_group": "kid",
+      "about": "Creative and kind. Draws, builds, and keeps every friend group together.",
+      "traits": [
+        "creative",
+        "kind",
+        "curious"
+      ],
+      "look": {
+        "skin": "#f1c9a5",
+        "hair": "#5a3320",
+        "outfit_main": "#f6d33c",
+        "outfit_accent": "#ffffff",
+        "accessories": [
+          "hairclip"
+        ]
+      },
+      "relative_height": 0.88,
+      "images": {
+        "blocky": {
+          "happy": "characters/blocky/mia_blocky_happy.png",
+          "sad": "characters/blocky/mia_blocky_sad.png",
+          "surprised": "characters/blocky/mia_blocky_surprised.png",
+          "angry": "characters/blocky/mia_blocky_angry.png"
+        },
+        "cute": {
+          "happy": "characters/cute/mia_cute_happy.png",
+          "sad": "characters/cute/mia_cute_sad.png",
+          "surprised": "characters/cute/mia_cute_surprised.png",
+          "angry": "characters/cute/mia_cute_angry.png"
+        }
+      }
+    },
+    {
+      "id": "maya",
+      "name": "Maya",
+      "role": "mom",
+      "world": "everyday",
+      "age_group": "adult",
+      "about": "Warm, organised and secretly the funniest person in the house. Fierce when family is in trouble.",
+      "traits": [
+        "caring",
+        "wise",
+        "protective"
+      ],
+      "look": {
+        "skin": "#e8b998",
+        "hair": "#3b2416",
+        "outfit_main": "#d9568a",
+        "outfit_accent": "#ffffff",
+        "accessories": [
+          "earrings"
+        ]
+      },
+      "relative_height": 1.0,
+      "images": {
+        "blocky": {
+          "happy": "characters/blocky/maya_blocky_happy.png",
+          "sad": "characters/blocky/maya_blocky_sad.png",
+          "surprised": "characters/blocky/maya_blocky_surprised.png",
+          "angry": "characters/blocky/maya_blocky_angry.png"
+        },
+        "cute": {
+          "happy": "characters/cute/maya_cute_happy.png",
+          "sad": "characters/cute/maya_cute_sad.png",
+          "surprised": "characters/cute/maya_cute_surprised.png",
+          "angry": "characters/cute/maya_cute_angry.png"
+        }
+      }
+    },
+    {
+      "id": "dan",
+      "name": "Dan",
+      "role": "dad",
+      "world": "everyday",
+      "age_group": "adult",
+      "about": "Dad-jokes champion and weekend grill master. Calm in a crisis, clumsy with tools.",
+      "traits": [
+        "funny",
+        "steady",
+        "clumsy"
+      ],
+      "look": {
+        "skin": "#e9bf9d",
+        "hair": "#2b2b2e",
+        "outfit_main": "#3c7a4a",
+        "outfit_accent": "#1d4a2b",
+        "accessories": [
+          "beard"
+        ]
+      },
+      "relative_height": 1.02,
+      "images": {
+        "blocky": {
+          "happy": "characters/blocky/dan_blocky_happy.png",
+          "sad": "characters/blocky/dan_blocky_sad.png",
+          "surprised": "characters/blocky/dan_blocky_surprised.png",
+          "angry": "characters/blocky/dan_blocky_angry.png"
+        },
+        "cute": {
+          "happy": "characters/cute/dan_cute_happy.png",
+          "sad": "characters/cute/dan_cute_sad.png",
+          "surprised": "characters/cute/dan_cute_surprised.png",
+          "angry": "characters/cute/dan_cute_angry.png"
+        }
+      }
+    },
+    {
+      "id": "nana",
+      "name": "Nana Rose",
+      "role": "grandma",
+      "world": "everyday",
+      "age_group": "elder",
+      "about": "Bakes the best cookies, knows every family secret, and never loses at cards.",
+      "traits": [
+        "gentle",
+        "sharp",
+        "generous"
+      ],
+      "look": {
+        "skin": "#efcfb3",
+        "hair": "#d9dde3",
+        "outfit_main": "#9b6fc4",
+        "outfit_accent": "#ffffff",
+        "accessories": [
+          "glasses",
+          "earrings"
+        ]
+      },
+      "relative_height": 0.93,
+      "images": {
+        "blocky": {
+          "happy": "characters/blocky/nana_blocky_happy.png",
+          "sad": "characters/blocky/nana_blocky_sad.png",
+          "surprised": "characters/blocky/nana_blocky_surprised.png",
+          "angry": "characters/blocky/nana_blocky_angry.png"
+        },
+        "cute": {
+          "happy": "characters/cute/nana_cute_happy.png",
+          "sad": "characters/cute/nana_cute_sad.png",
+          "surprised": "characters/cute/nana_cute_surprised.png",
+          "angry": "characters/cute/nana_cute_angry.png"
+        }
+      }
+    },
+    {
+      "id": "pops",
+      "name": "Pops",
+      "role": "grandpa",
+      "world": "everyday",
+      "age_group": "elder",
+      "about": "Tells long stories that somehow always end with a lesson. Fishing hat, slow walks.",
+      "traits": [
+        "wise",
+        "patient",
+        "storyteller"
+      ],
+      "look": {
+        "skin": "#e6bd9c",
+        "hair": "#cfd3d9",
+        "outfit_main": "#8a5a34",
+        "outfit_accent": "#e8d9b8",
+        "accessories": [
+          "mustache",
+          "glasses"
+        ]
+      },
+      "relative_height": 0.95,
+      "images": {
+        "blocky": {
+          "happy": "characters/blocky/pops_blocky_happy.png",
+          "sad": "characters/blocky/pops_blocky_sad.png",
+          "surprised": "characters/blocky/pops_blocky_surprised.png",
+          "angry": "characters/blocky/pops_blocky_angry.png"
+        },
+        "cute": {
+          "happy": "characters/cute/pops_cute_happy.png",
+          "sad": "characters/cute/pops_cute_sad.png",
+          "surprised": "characters/cute/pops_cute_surprised.png",
+          "angry": "characters/cute/pops_cute_angry.png"
+        }
+      }
+    },
+    {
+      "id": "bobo",
+      "name": "Bobo",
+      "role": "baby",
+      "world": "everyday",
+      "age_group": "baby",
+      "about": "Tiny, chaotic and adorable. Says one word per day and it is always the funniest one.",
+      "traits": [
+        "cute",
+        "chaotic",
+        "sleepy"
+      ],
+      "look": {
+        "skin": "#f7d7c0",
+        "hair": "#e9b44c",
+        "outfit_main": "#9fd8f0",
+        "outfit_accent": "#ffffff",
+        "accessories": [
+          "pacifier"
+        ]
+      },
+      "relative_height": 0.62,
+      "images": {
+        "blocky": {
+          "happy": "characters/blocky/bobo_blocky_happy.png",
+          "sad": "characters/blocky/bobo_blocky_sad.png",
+          "surprised": "characters/blocky/bobo_blocky_surprised.png",
+          "angry": "characters/blocky/bobo_blocky_angry.png"
+        },
+        "cute": {
+          "happy": "characters/cute/bobo_cute_happy.png",
+          "sad": "characters/cute/bobo_cute_sad.png",
+          "surprised": "characters/cute/bobo_cute_surprised.png",
+          "angry": "characters/cute/bobo_cute_angry.png"
+        }
+      }
+    },
+    {
+      "id": "leeteacher",
+      "name": "Ms. Lee",
+      "role": "teacher",
+      "world": "everyday",
+      "age_group": "adult",
+      "about": "Strict but fair. Notices everything, loves surprising the class with pop quizzes and prizes.",
+      "traits": [
+        "smart",
+        "strict",
+        "fair"
+      ],
+      "look": {
+        "skin": "#edc6a0",
+        "hair": "#1d1d24",
+        "outfit_main": "#7a2f4a",
+        "outfit_accent": "#ffffff",
+        "accessories": [
+          "glasses"
+        ]
+      },
+      "relative_height": 1.0,
+      "images": {
+        "blocky": {
+          "happy": "characters/blocky/leeteacher_blocky_happy.png",
+          "sad": "characters/blocky/leeteacher_blocky_sad.png",
+          "surprised": "characters/blocky/leeteacher_blocky_surprised.png",
+          "angry": "characters/blocky/leeteacher_blocky_angry.png"
+        },
+        "cute": {
+          "happy": "characters/cute/leeteacher_cute_happy.png",
+          "sad": "characters/cute/leeteacher_cute_sad.png",
+          "surprised": "characters/cute/leeteacher_cute_surprised.png",
+          "angry": "characters/cute/leeteacher_cute_angry.png"
+        }
+      }
+    },
+    {
+      "id": "gus",
+      "name": "Chef Gus",
+      "role": "chef",
+      "world": "everyday",
+      "age_group": "adult",
+      "about": "Dramatic cook who treats every dish like a championship final.",
+      "traits": [
+        "dramatic",
+        "passionate",
+        "generous"
+      ],
+      "look": {
+        "skin": "#e4b48f",
+        "hair": "#4a3020",
+        "outfit_main": "#f4f4f4",
+        "outfit_accent": "#d8d8d8",
+        "accessories": [
+          "chefhat",
+          "mustache"
+        ]
+      },
+      "relative_height": 1.0,
+      "images": {
+        "blocky": {
+          "happy": "characters/blocky/gus_blocky_happy.png",
+          "sad": "characters/blocky/gus_blocky_sad.png",
+          "surprised": "characters/blocky/gus_blocky_surprised.png",
+          "angry": "characters/blocky/gus_blocky_angry.png"
+        },
+        "cute": {
+          "happy": "characters/cute/gus_cute_happy.png",
+          "sad": "characters/cute/gus_cute_sad.png",
+          "surprised": "characters/cute/gus_cute_surprised.png",
+          "angry": "characters/cute/gus_cute_angry.png"
+        }
+      }
+    },
+    {
+      "id": "sirbolt",
+      "name": "Sir Bolt",
+      "role": "knight",
+      "world": "fantasy",
+      "age_group": "adult",
+      "about": "Loyal knight of the Silver Keep. Very serious, very shiny, very afraid of geese.",
+      "traits": [
+        "loyal",
+        "serious",
+        "brave"
+      ],
+      "look": {
+        "skin": "#ecc3a0",
+        "hair": "#8a5a2b",
+        "outfit_main": "#aab3c0",
+        "outfit_accent": "#d33a3a",
+        "accessories": [
+          "helmet",
+          "cape_red"
+        ]
+      },
+      "relative_height": 1.0,
+      "images": {
+        "blocky": {
+          "happy": "characters/blocky/sirbolt_blocky_happy.png",
+          "sad": "characters/blocky/sirbolt_blocky_sad.png",
+          "surprised": "characters/blocky/sirbolt_blocky_surprised.png",
+          "angry": "characters/blocky/sirbolt_blocky_angry.png"
+        },
+        "cute": {
+          "happy": "characters/cute/sirbolt_cute_happy.png",
+          "sad": "characters/cute/sirbolt_cute_sad.png",
+          "surprised": "characters/cute/sirbolt_cute_surprised.png",
+          "angry": "characters/cute/sirbolt_cute_angry.png"
+        }
+      }
+    },
+    {
+      "id": "merlo",
+      "name": "Merlo",
+      "role": "wizard",
+      "world": "fantasy",
+      "age_group": "elder",
+      "about": "Forgetful wizard whose spells work on the third try. Collects strange hats and stranger potions.",
+      "traits": [
+        "wise",
+        "forgetful",
+        "magical"
+      ],
+      "look": {
+        "skin": "#e8c4a2",
+        "hair": "#e6e8ee",
+        "outfit_main": "#3a49b8",
+        "outfit_accent": "#ffd447",
+        "accessories": [
+          "wizardhat",
+          "longbeard"
+        ]
+      },
+      "relative_height": 0.98,
+      "images": {
+        "blocky": {
+          "happy": "characters/blocky/merlo_blocky_happy.png",
+          "sad": "characters/blocky/merlo_blocky_sad.png",
+          "surprised": "characters/blocky/merlo_blocky_surprised.png",
+          "angry": "characters/blocky/merlo_blocky_angry.png"
+        },
+        "cute": {
+          "happy": "characters/cute/merlo_cute_happy.png",
+          "sad": "characters/cute/merlo_cute_sad.png",
+          "surprised": "characters/cute/merlo_cute_surprised.png",
+          "angry": "characters/cute/merlo_cute_angry.png"
+        }
+      }
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "role": "fairy",
+      "world": "fantasy",
+      "age_group": "kid",
+      "about": "Tiny glowing fairy of the Moss Woods. Mischievous, quick, and loyal to the right friends.",
+      "traits": [
+        "mischievous",
+        "quick",
+        "loyal"
+      ],
+      "look": {
+        "skin": "#f5d6bd",
+        "hair": "#3fc79a",
+        "outfit_main": "#7be0b5",
+        "outfit_accent": "#ffffff",
+        "accessories": [
+          "fairywings",
+          "star"
+        ]
+      },
+      "relative_height": 0.8,
+      "images": {
+        "blocky": {
+          "happy": "characters/blocky/pip_blocky_happy.png",
+          "sad": "characters/blocky/pip_blocky_sad.png",
+          "surprised": "characters/blocky/pip_blocky_surprised.png",
+          "angry": "characters/blocky/pip_blocky_angry.png"
+        },
+        "cute": {
+          "happy": "characters/cute/pip_cute_happy.png",
+          "sad": "characters/cute/pip_cute_sad.png",
+          "surprised": "characters/cute/pip_cute_surprised.png",
+          "angry": "characters/cute/pip_cute_angry.png"
+        }
+      }
+    },
+    {
+      "id": "luna",
+      "name": "Princess Luna",
+      "role": "princess",
+      "world": "fantasy",
+      "age_group": "teen",
+      "about": "Princess of the Moon Kingdom who would rather explore than attend royal dinners.",
+      "traits": [
+        "adventurous",
+        "graceful",
+        "stubborn"
+      ],
+      "look": {
+        "skin": "#f0cdb0",
+        "hair": "#f1d36a",
+        "outfit_main": "#7a5cd1",
+        "outfit_accent": "#ffd447",
+        "accessories": [
+          "crown"
+        ]
+      },
+      "relative_height": 0.96,
+      "images": {
+        "blocky": {
+          "happy": "characters/blocky/luna_blocky_happy.png",
+          "sad": "characters/blocky/luna_blocky_sad.png",
+          "surprised": "characters/blocky/luna_blocky_surprised.png",
+          "angry": "characters/blocky/luna_blocky_angry.png"
+        },
+        "cute": {
+          "happy": "characters/cute/luna_cute_happy.png",
+          "sad": "characters/cute/luna_cute_sad.png",
+          "surprised": "characters/cute/luna_cute_surprised.png",
+          "angry": "characters/cute/luna_cute_angry.png"
+        }
+      }
+    },
+    {
+      "id": "gizmo",
+      "name": "Gizmo RX-7",
+      "role": "robot",
+      "world": "fantasy",
+      "age_group": "machine",
+      "about": "Helper robot from a future city. Takes everything literally and rates things out of ten.",
+      "traits": [
+        "literal",
+        "helpful",
+        "curious"
+      ],
+      "look": {
+        "skin": "#b9c6d3",
+        "hair": "#6d7a88",
+        "outfit_main": "#8d9bab",
+        "outfit_accent": "#35c9f0",
+        "accessories": [
+          "antenna"
+        ]
+      },
+      "relative_height": 0.95,
+      "images": {
+        "blocky": {
+          "happy": "characters/blocky/gizmo_blocky_happy.png",
+          "sad": "characters/blocky/gizmo_blocky_sad.png",
+          "surprised": "characters/blocky/gizmo_blocky_surprised.png",
+          "angry": "characters/blocky/gizmo_blocky_angry.png"
+        },
+        "cute": {
+          "happy": "characters/cute/gizmo_cute_happy.png",
+          "sad": "characters/cute/gizmo_cute_sad.png",
+          "surprised": "characters/cute/gizmo_cute_surprised.png",
+          "angry": "characters/cute/gizmo_cute_angry.png"
+        }
+      }
+    },
+    {
+      "id": "zorp",
+      "name": "Zorp",
+      "role": "alien",
+      "world": "fantasy",
+      "age_group": "kid",
+      "about": "Friendly alien from Planet Blip, studying humans and pizza. Often misunderstands idioms.",
+      "traits": [
+        "curious",
+        "friendly",
+        "clueless"
+      ],
+      "look": {
+        "skin": "#8fd66c",
+        "hair": "#6bb84c",
+        "outfit_main": "#6a4bd0",
+        "outfit_accent": "#c8b8ff",
+        "accessories": [
+          "antennaballs"
+        ]
+      },
+      "relative_height": 0.9,
+      "images": {
+        "blocky": {
+          "happy": "characters/blocky/zorp_blocky_happy.png",
+          "sad": "characters/blocky/zorp_blocky_sad.png",
+          "surprised": "characters/blocky/zorp_blocky_surprised.png",
+          "angry": "characters/blocky/zorp_blocky_angry.png"
+        },
+        "cute": {
+          "happy": "characters/cute/zorp_cute_happy.png",
+          "sad": "characters/cute/zorp_cute_sad.png",
+          "surprised": "characters/cute/zorp_cute_surprised.png",
+          "angry": "characters/cute/zorp_cute_angry.png"
+        }
+      }
+    },
+    {
+      "id": "finn",
+      "name": "Captain Finn",
+      "role": "pirate",
+      "world": "fantasy",
+      "age_group": "adult",
+      "about": "Cheerful pirate captain who is terrible at maps and amazing at singing.",
+      "traits": [
+        "cheerful",
+        "boastful",
+        "lucky"
+      ],
+      "look": {
+        "skin": "#dfa982",
+        "hair": "#3a1f12",
+        "outfit_main": "#f4f4f4",
+        "outfit_accent": "#c0242e",
+        "accessories": [
+          "piratehat",
+          "eyepatch",
+          "mustache"
+        ]
+      },
+      "relative_height": 1.0,
+      "images": {
+        "blocky": {
+          "happy": "characters/blocky/finn_blocky_happy.png",
+          "sad": "characters/blocky/finn_blocky_sad.png",
+          "surprised": "characters/blocky/finn_blocky_surprised.png",
+          "angry": "characters/blocky/finn_blocky_angry.png"
+        },
+        "cute": {
+          "happy": "characters/cute/finn_cute_happy.png",
+          "sad": "characters/cute/finn_cute_sad.png",
+          "surprised": "characters/cute/finn_cute_surprised.png",
+          "angry": "characters/cute/finn_cute_angry.png"
+        }
+      }
+    },
+    {
+      "id": "shade",
+      "name": "Shade",
+      "role": "ninja",
+      "world": "fantasy",
+      "age_group": "teen",
+      "about": "Silent ninja who communicates mostly by eyebrow. Secretly loves cute animals.",
+      "traits": [
+        "silent",
+        "agile",
+        "secretly soft"
+      ],
+      "look": {
+        "skin": "#e7bd98",
+        "hair": "#17171b",
+        "outfit_main": "#26262e",
+        "outfit_accent": "#c0242e",
+        "accessories": [
+          "ninjahood"
+        ]
+      },
+      "relative_height": 0.95,
+      "images": {
+        "blocky": {
+          "happy": "characters/blocky/shade_blocky_happy.png",
+          "sad": "characters/blocky/shade_blocky_sad.png",
+          "surprised": "characters/blocky/shade_blocky_surprised.png",
+          "angry": "characters/blocky/shade_blocky_angry.png"
+        },
+        "cute": {
+          "happy": "characters/cute/shade_cute_happy.png",
+          "sad": "characters/cute/shade_cute_sad.png",
+          "surprised": "characters/cute/shade_cute_surprised.png",
+          "angry": "characters/cute/shade_cute_angry.png"
+        }
+      }
+    },
+    {
+      "id": "boo",
+      "name": "Boo",
+      "role": "ghost",
+      "world": "fantasy",
+      "age_group": "kid",
+      "about": "Shy friendly ghost who lives in an old library and is scared of the dark.",
+      "traits": [
+        "shy",
+        "friendly",
+        "floaty"
+      ],
+      "look": {
+        "skin": "#eef3ff",
+        "hair": "#cfd9f5",
+        "outfit_main": "#eef3ff",
+        "outfit_accent": "#cfd9f5",
+        "accessories": []
+      },
+      "relative_height": 0.9,
+      "images": {
+        "blocky": {
+          "happy": "characters/blocky/boo_blocky_happy.png",
+          "sad": "characters/blocky/boo_blocky_sad.png",
+          "surprised": "characters/blocky/boo_blocky_surprised.png",
+          "angry": "characters/blocky/boo_blocky_angry.png"
+        },
+        "cute": {
+          "happy": "characters/cute/boo_cute_happy.png",
+          "sad": "characters/cute/boo_cute_sad.png",
+          "surprised": "characters/cute/boo_cute_surprised.png",
+          "angry": "characters/cute/boo_cute_angry.png"
+        }
+      }
+    },
+    {
+      "id": "ember",
+      "name": "Ember",
+      "role": "dragon kid",
+      "world": "fantasy",
+      "age_group": "kid",
+      "about": "Half-dragon kid who sneezes tiny flames when excited. Proud, hot-headed, big heart.",
+      "traits": [
+        "proud",
+        "hot-headed",
+        "loyal"
+      ],
+      "look": {
+        "skin": "#f1b98e",
+        "hair": "#e8552a",
+        "outfit_main": "#e8552a",
+        "outfit_accent": "#ffd447",
+        "accessories": [
+          "horns",
+          "dragontail",
+          "dragonwings"
+        ]
+      },
+      "relative_height": 0.9,
+      "images": {
+        "blocky": {
+          "happy": "characters/blocky/ember_blocky_happy.png",
+          "sad": "characters/blocky/ember_blocky_sad.png",
+          "surprised": "characters/blocky/ember_blocky_surprised.png",
+          "angry": "characters/blocky/ember_blocky_angry.png"
+        },
+        "cute": {
+          "happy": "characters/cute/ember_cute_happy.png",
+          "sad": "characters/cute/ember_cute_sad.png",
+          "surprised": "characters/cute/ember_cute_surprised.png",
+          "angry": "characters/cute/ember_cute_angry.png"
+        }
+      }
+    },
+    {
+      "id": "grim",
+      "name": "Lord Grim",
+      "role": "villain",
+      "world": "fantasy",
+      "age_group": "adult",
+      "about": "Dramatic dark lord with elaborate plans that always fail in funny ways. Hates being laughed at.",
+      "traits": [
+        "dramatic",
+        "scheming",
+        "petty"
+      ],
+      "look": {
+        "skin": "#c9b8d6",
+        "hair": "#1a1224",
+        "outfit_main": "#2a1840",
+        "outfit_accent": "#b43cff",
+        "accessories": [
+          "cape_dark"
+        ]
+      },
+      "relative_height": 1.04,
+      "images": {
+        "blocky": {
+          "happy": "characters/blocky/grim_blocky_happy.png",
+          "sad": "characters/blocky/grim_blocky_sad.png",
+          "surprised": "characters/blocky/grim_blocky_surprised.png",
+          "angry": "characters/blocky/grim_blocky_angry.png"
+        },
+        "cute": {
+          "happy": "characters/cute/grim_cute_happy.png",
+          "sad": "characters/cute/grim_cute_sad.png",
+          "surprised": "characters/cute/grim_cute_surprised.png",
+          "angry": "characters/cute/grim_cute_angry.png"
+        }
+      }
+    }
+  ]
+}
