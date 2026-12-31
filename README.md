@@ -1,14 +1,14 @@
 # Blocky Buddies — original story characters
 
-20 original characters in **two art styles**, each with **4 expressions** (160 transparent PNGs).
+20 original characters in **two soft 3D-render styles**, each with **4 expressions** (160 transparent PNGs).
 They are made for story / video making: a story tool or chat can pick a character image, drop it on a scene, and write the story around it.
 
-> These characters are original drawings in a generic "blocky avatar" look. They are **not** Roblox assets and are not affiliated with Roblox.
+> These characters are original 3D-style renders in a generic "blocky avatar" look. They are **not** Roblox assets and are not affiliated with Roblox.
 
 | Style | Look |
 |---|---|
-| `blocky` | Boxy 3D-look figures: square head, rectangular arms and legs |
-| `cute` | Soft round figures: big head, small body, big sparkly eyes, blush |
+| `blocky` | Glossy 3D-look figures: rounded-cube head, boxy arms and legs |
+| `cute` | Glossy 3D-look dolls: big round head, small body, big sparkly eyes, blush |
 
 Preview sheets: [`sheets/all_blocky.png`](sheets/all_blocky.png) · [`sheets/all_cute.png`](sheets/all_cute.png)
 
@@ -21,7 +21,8 @@ Heights are relative (baby is small, dad is tall), so a family lineup looks righ
 ## Files
 - `characters/<style>/<id>_<style>_<expression>.png`: e.g. `characters/cute/mia_cute_happy.png`. Expressions: `happy`, `sad`, `surprised`, `angry`.
 - `characters.json`: the catalog. For each character: name, role, world, personality traits, short backstory, colours, accessories and the image path for every style and expression.
-- `src/`: the generator (Python + `rsvg-convert`) so you can edit or add characters (`src/roster.py`) and rebuild: `python3 src/gen.py characters && python3 src/sheet.py && python3 src/build_catalog.py`.
+- `src3d/`: the 3D generator (three.js scene in headless Chrome, driven by Python/Playwright). `roster.json` holds the cast, `build.js` builds each character, `render.py` writes the PNGs. Setup: `npm install three`, serve the folder with `python3 -m http.server 8765`, then `python3 render.py out all blocky,cute happy,sad,surprised,angry`.
+- `src/`: the older flat 2D generator (kept for reference; the images in `characters/` now come from `src3d/`).
 
 ## Using it from a story chat
 Give the chat the raw `characters.json` URL and say, for example:
@@ -33,7 +34,8 @@ Image base URL: `https://raw.githubusercontent.com/dhanush-padayana-jayant/block
 
 ## Limits (honest)
 - One standing pose per character, front view. Expressions change only the face.
-- Drawn with simple vector shapes, so they are stylised, not detailed 3D renders.
+- Built from simple 3D shapes (rounded boxes, spheres, capsules) with soft lighting, so they look like toy renders, not hand-modelled 3D art. Hair and some props are simple.
+- PNGs are colour-reduced (256 colours) to keep the repo small; slight banding is possible.
 - Not checked inside any particular video/story tool; only rendered and viewed here.
 
 ## License
